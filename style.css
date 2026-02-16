@@ -1,0 +1,18 @@
+#memory-curator-settings .inline-drawer-content {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px;
+}
+
+#memory-curator-settings label {
+  font-size: 0.9em;
+  margin-top: 4px;
+}
+
+#memory-curator-settings .checkbox_label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}

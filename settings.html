@@ -1,0 +1,26 @@
+<div class="memory-curator-settings">
+    <div class="inline-drawer">
+        <div class="inline-drawer-toggle inline-drawer-header">
+            <b>Memory Curator</b>
+            <div class="inline-drawer-icon fa-solid fa-circle-chevron-down down"></div>
+        </div>
+        <div class="inline-drawer-content">
+            <label class="checkbox_label">
+                <input type="checkbox" id="mc_enabled">
+                <span>Enable Memory Curator</span>
+            </label>
+            <hr>
+            <label for="mc_server_url">Server URL</label>
+            <input type="text" id="mc_server_url" class="text_pole" placeholder="https://your-worker.workers.dev">
+            <label for="mc_api_key">API Key</label>
+            <input type="password" id="mc_api_key" class="text_pole" placeholder="Your curator API key">
+            <hr>
+            <label for="mc_msg_depth">Message Depth (recent messages to send)</label>
+            <input type="number" id="mc_msg_depth" class="text_pole" min="3" max="30" value="12">
+            <label for="mc_inject_depth">Injection Depth (0 = right before response)</label>
+            <input type="number" id="mc_inject_depth" class="text_pole" min="0" max="10" value="1">
+            <hr>
+            <small>Memory Curator v1.0.0 — Lei & Claude</small>
+        </div>
+    </div>
+</div>

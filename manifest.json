@@ -1,0 +1,11 @@
+{
+    "display_name": "Memory Curator",
+    "loading_order": 100,
+    "requires": [],
+    "optional": [],
+    "js": "index.js",
+    "css": "style.css",
+    "author": "Lei & Claude",
+    "version": "1.0.0",
+    "homePage": ""
+}
